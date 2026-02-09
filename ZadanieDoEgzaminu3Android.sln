@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZadanieDoEgzaminu3Android", "ZadanieDoEgzaminu3Android\ZadanieDoEgzaminu3Android.csproj", "{BCE87A01-5B50-466D-A878-14B818DF6C3E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BCE87A01-5B50-466D-A878-14B818DF6C3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCE87A01-5B50-466D-A878-14B818DF6C3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCE87A01-5B50-466D-A878-14B818DF6C3E}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{BCE87A01-5B50-466D-A878-14B818DF6C3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCE87A01-5B50-466D-A878-14B818DF6C3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCE87A01-5B50-466D-A878-14B818DF6C3E}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF8D2A3C-A604-4FA5-B3CF-B45AC0263049}
+	EndGlobalSection
+EndGlobal
